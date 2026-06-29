@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ITERIA - Instalaciones Técnicas Eléctricas Arteaga</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="logo">
+      <img src="logo-iteria.png" alt="Logo ITERIA">
+      <h1>ITERIA</h1>
+    </div>
+    <nav>
+      <a href="#inicio">Inicio</a>
+      <a href="#servicios">Servicios</a>
+      <a href="#proyectos">Proyectos</a>
+      <a href="#contacto">Contacto</a>
+      <button class="call-btn">📞 Llama Ahora</button>
+    </nav>
+  </header>
+
+  <section class="hero" id="inicio">
+    <div class="hero-text">
+      <h2>INSTALACIONES TÉCNICAS ELÉCTRICAS ARTEAGA</h2>
+      <p>Residenciales e Industriales</p>
+      <button class="cta">Solicitar Servicio</button>
+    </div>
+    <div class="hero-img">
+      <img src="electricista.jpg" alt="Electricista trabajando">
+    </div>
+  </section>
+
+  <section class="galeria">
+    <h3>Nuestros Trabajos</h3>
+    <div class="grid">
+      <img src="proyecto1.jpg" alt="Instalación eléctrica">
+      <img src="proyecto2.jpg" alt="Canalización industrial">
+      <img src="proyecto3.jpg" alt="Panel eléctrico">
+      <img src="proyecto4.jpg" alt="Casa moderna">
+      <img src="proyecto5.jpg" alt="Conexión a tierra">
+      <img src="proyecto6.jpg" alt="Medidores CFE">
+    </div>
+  </section>
+
+  <footer>
+    <p><strong>INSTALACIONES TÉCNICAS ELÉCTRICAS RESIDENCIALES E INDUSTRIALES ARTEAGA</strong></p>
+    <p>ITERIA • Confianza y calidad en cada proyecto</p>
+    <p>Cel. 7224421012 | Tel. 5590564227</p>
+    <p>Correo: miguel.electricidad@correo.com</p>
+    <p>© 2026 ITERIA. Todos los derechos reservados.</p>
+  </footer>
+</body>
+</html>
+body {
+  font-family: 'Roboto', sans-serif;
+  margin: 0;
+  background-color: #f4f4f4;
+  color: #222;
+}
+
+header {
+  background-color: #001f3f;
+  color: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+}
+
+.logo img {
+  height: 50px;
+  margin-right: 10px;
+}
+
+nav a {
+  color: #fff;
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.call-btn {
+  background-color: #ffcc00;
+  border: none;
+  padding: 10px 15px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #003366;
+  color: #fff;
+  padding: 50px;
+}
+
+.hero-text h2 {
+  font-size: 2em;
+  color: #ffcc00;
+}
+
+.cta {
+  background-color: #ffcc00;
+  border: none;
+  padding: 10px 20px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.galeria {
+  padding: 40px;
+  text-align: center;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 15px;
+}
+
+.grid img {
+  width: 100%;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+footer {
+  background-color: #001f3f;
+  color: #fff;
+  text-align: center;
+  padding: 20px;
+}
